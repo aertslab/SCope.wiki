@@ -19,6 +19,7 @@ We define `M` and `N` as the number of rows and the number of columns respective
 - `Embedding` an N-by-Y matrix of type float. This is used to stored the coordinates of the cells in a Y-dimensional space.
 - `Embedding_Seurat_res2` a second N-by-Y matrix of type float. Used for storing extra embeddings.
 - `CellID` an N array of type string storing the cell ids
+- `SeuratClusterings` an N-by-Y matrix of type int. This is used to store the clusters from multiple Seurat analysis with a different resolution parameter.
 - `RegulonsAUC` an N-by-Y matrix of type float. This is used to stored the AUC values computed by scoring Y regulons on the cells with AUCell.
 - `Annotation`
 - `nUMI` an N array of type integer storing the number of UMIs per cell

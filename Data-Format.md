@@ -9,7 +9,7 @@ We define `M` and `N` as the number of rows and the number of columns respective
 ```
 meta = {
     embeddings: [{
-        id: "Embedding",
+        id: -1,
         name: ""
     }, {
         id: 1,

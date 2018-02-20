@@ -5,6 +5,28 @@ We define `M` and `N` as the number of rows and the number of columns respective
 
 # Global attributes
 `title` a string label identifiying the data containing in the loom file
+`meta` a JSON string containing all the meta data related to embeddings and clusterings: e.g.:
+```
+meta = {
+    embeddings: [{
+        id: "Embedding",
+        name: ""
+    }, {
+        id: 1,
+        name: "Seurat 82PC, 30 perplexity"
+    }],
+    clusterings: [{
+        id: 5,
+        name: "Seurat resolution 2.0",
+        clusters: [{
+            id: 0,
+            name: "Mushroom Body (1)",
+            description: "",
+            markers_id: 1
+        }]
+    }]
+}
+```
 
 # Row attributes
 - `Gene` an M array of type string storing the symbols of the genes

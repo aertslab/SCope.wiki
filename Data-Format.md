@@ -4,8 +4,8 @@ We follow the normal convention for loom files where possible, but with some ext
 We define `M` and `N` as the number of rows and the number of columns respectively in the expression matrix.
 
 # Global attributes
-`title` a string label identifiying the data containing in the loom file
-`meta` a JSON string containing all the meta data related to embeddings and clusterings: e.g.:
+- `title` a string label identifiying the data containing in the loom file
+- `meta` a JSON string containing all the meta data related to embeddings and clusterings: e.g.:
 ```
 meta = {
     embeddings: [{

@@ -21,12 +21,18 @@ MetaData = {
     }],
     clusterings: [{
         id: 0,
-        method: "Seurat",
+        group: "Seurat",
         name: "Seurat resolution 2.0",
         clusters: [{
             id: 0,
             description: "Mushroom Body (1)",
         }]
+    }],
+    markers: [{
+        id: 0,
+        clusteringGroup: "",
+        clusteringId: "",
+        clusterId: ""
     }]
 }
 ```

@@ -5,7 +5,7 @@ We define `M` and `N` as the number of rows and the number of columns respective
 
 # Global attributes
 - `Title` a string label identifiying the data containing in the loom file
-- `MetaData` a JSON string containing all the meta data related to embeddings and clusterings: e.g.:
+- `MetaData` a JSON string containing all the meta data related to annotations, embeddings and clusterings: e.g.:
 ```
 MetaData = {
     annotations: [{

@@ -16,11 +16,11 @@ MetaData = {
         id: -1,
         name: "SCENIC 25PC, 60 perplexity",
     }, {
-        id: 1,
+        id: 0,
         name: "Seurat 82PC, 30 perplexity"
     }],
     clusterings: [{
-        id: 5,
+        id: 0,
         method: "Seurat",
         name: "Seurat resolution 2.0",
         clusters: [{

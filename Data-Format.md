@@ -21,7 +21,8 @@ MetaData = {
     }],
     clusterings: [{
         id: 5,
-        name: "Seurat resolution 2.0",
+        method: "Seurat",
+        description: "Seurat resolution 2.0",
         clusters: [{
             id: 0,
             name: "Mushroom Body (1)",

@@ -8,32 +8,41 @@ We define `M` and `N` as the number of rows and the number of columns respective
 - `MetaData` a JSON string containing all the meta data related to annotations, embeddings, clusterings and markers: e.g.:
 ```
 MetaData = {
-    annotations: [{
-        name: "",
-        values: []
+    "annotations": [{
+        "name": "",
+        "values": []
     }],
-    embeddings: [{
-        id: -1,
-        name: "SCENIC 25PC, 60 perplexity",
+    "embeddings": [{
+        "id": -1,
+        "name": "SCENIC 25PC, 60 perplexity",
     }, {
-        id: 0,
-        name: "Seurat 82PC, 30 perplexity"
+        "id": 0,
+        "name": "Seurat 82PC, 30 perplexity"
     }],
-    clusterings: [{
-        id: 0,
-        group: "Seurat",
-        name: "Seurat resolution 2.0",
-        clusters: [{
-            id: 0,
-            description: "Mushroom Body (1)",
+    "clusterings": [{
+        "id": 0,
+        "group": "Seurat",
+        "name": "Seurat resolution 2.0",
+        "clusters": [{
+            "id": 0,
+            "description": "Mushroom Body (1)",
         }]
     }],
-    markers: [{
-        id: 0,
-        clusteringGroup: "",
-        clusteringId: "",
-        clusterId: ""
-    }]
+    "markers": [{
+        "id": 0,
+        "clusteringGroup": "",
+        "clusteringId": "",
+        "clusterId": ""
+    }],
+    "regulonThresholds": [{
+        "regulon": "Abd-B_(17g)",
+        "defaultThresholdValue": 0.00909688,
+        "defaultThresholdName": "tenPercentOfMax",
+        "allThresholds": {
+              "tenPercentOfMax": 0.00909688
+        }
+        
+      }]
 }
 ```
 

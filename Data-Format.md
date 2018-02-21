@@ -8,6 +8,10 @@ We define `M` and `N` as the number of rows and the number of columns respective
 - `MetaData` a JSON string containing all the meta data related to embeddings and clusterings: e.g.:
 ```
 MetaData = {
+    annotations: [{
+        name: "",
+        values: []
+    }],
     embeddings: [{
         id: -1,
         name: ""

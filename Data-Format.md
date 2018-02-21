@@ -49,7 +49,6 @@ MetaData = {
 - `CellID` an N array of type string storing the cell IDs
 - `SeuratClusterings` an N-by-Y matrix of type int. This is used to store the clusters from multiple Seurat analysis with a different resolution parameter.
 - `RegulonsAUC` an N-by-Y matrix of type float. This is used to stored the AUC values computed by scoring Y regulons on the cells with AUCell.
-- `Annotation`
 - `nUMI` an N array of type integer storing the number of UMIs per cell
 - `nGene` an N array of type integer storing the number of genes per cell
 - `Age` an N array of type integer storing the age of the Fly whose the cell is coming from

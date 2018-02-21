@@ -60,7 +60,7 @@ MetaData = {
 - `Embeddings_X` a second N-by-Z matrix of type float. Used for storing the X coordinates of the Z extra embeddings.
 - `Embeddings_Y` a second N-by-Z matrix of type float. Used for storing the Y coordinates of the Z extra embeddings.
 - `CellID` an N array of type string storing the cell IDs
-- `SeuratClusterings` an N-by-Y matrix of type int. This is used to store the clusters from multiple Seurat analysis with a different resolution parameter.
+- `Clusterings` an N-by-Y matrix of type int. This is used to store the clusters from multiple analysis, such as Seurat with a different resolution parameter.
 - `RegulonsAUC` an N-by-Y matrix of type float. This is used to stored the AUC values computed by scoring Y regulons on the cells with AUCell.
 - `nUMI` an N array of type integer storing the number of UMIs per cell
 - `nGene` an N array of type integer storing the number of genes per cell

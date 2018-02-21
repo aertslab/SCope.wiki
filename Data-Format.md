@@ -14,7 +14,7 @@ MetaData = {
     }],
     embeddings: [{
         id: -1,
-        name: ""
+        name: "SCENIC 25PC, 60 perplexity",
     }, {
         id: 1,
         name: "Seurat 82PC, 30 perplexity"

@@ -48,7 +48,7 @@ MetaData = {
 - `attributes` a unique list of values for each metadata annotation i.e. Age, Genotype
 - `embeddings` names and IDs for each embedding in `Embeddings_X` and `Embeddings_Y`
 - `clusterings` Descriptions and sources from each clustering. ID matches Z in `ClusterMarkers_Z`
-- `thresholds` AUC thresholds for each regulon
+- `regulonThresholds` AUC thresholds for each regulon
 
 # Row attributes
 - `Gene` an M array of type string storing the symbols of the genes

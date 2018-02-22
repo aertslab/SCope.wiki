@@ -28,12 +28,6 @@ MetaData = {
             "description": "Mushroom Body (1)",
         }]
     }],
-    "markers": [{
-        "id": 0,
-        "clusteringGroup": "",
-        "clusteringId": "",
-        "clusterId": ""
-    }],
     "regulonThresholds": [{
         "regulon": "Abd-B_(17g)",
         "defaultThresholdValue": 0.00909688,
@@ -41,7 +35,6 @@ MetaData = {
         "allThresholds": {
               "tenPercentOfMax": 0.00909688
         }
-        
       }]
 }
 ```
@@ -56,7 +49,7 @@ MetaData = {
 - `HsapOrthologues` an M array of type string storing the gene symbols of the Human orthologous
 - `MmusOrthologues` an M array of type string storing the gene symbols of the Fly orthologous
 - `Regulons` an M-by-X matrix of type string where X is the number of regulons inferred by SCENIC. This is used to store the genes present in each of the regulons.
-- `SeuratMarkers_Z` an M-by-X matrix of type string where X is the number clusters found across all the analysis and Z is the index number of corresponding Seurat cluster in SeuratClusterings column attribute.
+- `ClusteringMarkers_Z` an M-by-X matrix of type string where X is the number clusters found across all the analysis and Z is the index number of corresponding Seurat cluster in SeuratClusterings column attribute.
 - `GeneSets` an M-by-X matrix of type string where X is the number of external gene sets.
 
 # Column attributes

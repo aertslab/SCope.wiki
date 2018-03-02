@@ -45,7 +45,7 @@ Where:-
  * `regulonThresholds` AUC thresholds for each regulon.
 
 
-- `Subclusters` a JSON string containing information about subclusters including embeddings
+- `Subclusters` a JSON string containing information about subclusters including embeddings - Very inefficient for now
 ```json
 Subclusters = {
   "clustering_0" : {

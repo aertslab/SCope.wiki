@@ -6,7 +6,7 @@ We define `M` and `N` as the number of rows and the number of columns respective
 # Global attributes
 - `Title` a string label identifiying the data containing in the loom file
 - `MetaData` a JSON string containing all the meta data related to annotations, embeddings, clusterings and markers: e.g.:
-```
+```json
 MetaData = {
     "annotations": [{
         "name": "",
@@ -38,10 +38,38 @@ MetaData = {
       }]
 }
 ```
-- `attributes` a unique list of values for each metadata annotation i.e. Age, Genotype
-- `embeddings` names and IDs for each embedding in `Embeddings_X` and `Embeddings_Y`
-- `clusterings` Descriptions and sources from each clustering. ID matches Z in `ClusterMarkers_Z`
-- `regulonThresholds` AUC thresholds for each regulon
+Where:-
+ * `attributes` a unique list of values for each metadata annotation i.e. Age, Genotype
+ * `embeddings` names and IDs for each embedding in `Embeddings_X` and `Embeddings_Y`.
+ * `clusterings` Descriptions and sources from each clustering. ID matches Z in `ClusterMarkers_Z`.
+ * `regulonThresholds` AUC thresholds for each regulon.
+
+
+- `Subclusters` a JSON string containing information about subclusters including embeddings
+```json
+Subclusters = {
+  "clustering_0" : {
+    "embedding": {
+      "cluster_0": {
+        "x": [],
+        "y": []
+      },
+      "cluster_1": {
+        "x": [],
+        "y": []
+      }  
+    },
+    "markers": {
+      "cluster_0": {
+        "subcluster_0": [],
+        "subcluster_1": [],
+        "subcluster_2": [],
+        
+      }
+    }
+  }
+}
+```
 
 # Row attributes
 - `Gene` an M array of type string storing the symbols of the genes

@@ -34,7 +34,8 @@ MetaData = {
         "defaultThresholdName": "tenPercentOfMax",
         "allThresholds": {
               "tenPercentOfMax": 0.00909688
-        }
+        },
+        "motifData": "idmmpmm__Abd-B.png"
       }]
 }
 ```

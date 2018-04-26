@@ -25,7 +25,7 @@ MetaData = {
     }],
     "clusterings": [{
         "id": 0,
-        "clusteringLevel": 0,
+        "level": 0,
         "parentClusteringId": -1,
         "group": "Seurat",
         "name": "Seurat resolution 2.0",

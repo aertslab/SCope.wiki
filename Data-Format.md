@@ -15,13 +15,13 @@ MetaData = {
     "embeddings": [{
         "id": 0,
         "name": "SCENIC 25PC, 60 perplexity",
-        "parentClusteringId": 0,
+        "parentClusteringId": -1,
         "clusterId": 0,
         "default": true
     }, {
         "id": 1,
         "name": "Seurat 82PC, 30 perplexity",
-        "parentClusteringId": 0,
+        "parentClusteringId": -1,
         "clusterId": 0,
         "default": false
     }],

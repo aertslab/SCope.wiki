@@ -23,6 +23,9 @@ MetaData = {
         "id": 0,
         "group": "Seurat",
         "name": "Seurat resolution 2.0",
+        "params": {
+            "resolution": 2
+        },
         "clusters": [{
             "id": 0,
             "description": "Mushroom Body (1)",

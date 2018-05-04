@@ -5,6 +5,9 @@ We define `M` and `N` as the number of rows and the number of columns respective
 
 # Global attributes
 - `Title` a string label identifiying the data containing in the loom file
+- `SCopeTreeL1` top level category in SCope
+- `SCopeTreeL2` second level category in SCope
+- `SCopeTreeL3` third level category in SCope
 - `MetaData` a JSON string containing all the meta data related to annotations, embeddings, clusterings and markers: e.g.:
 ```json
 MetaData = {
@@ -56,7 +59,7 @@ Where:-
  * `clusterings` Descriptions and sources from each clustering. ID matches Z in `ClusterMarkers_Z`.
  * `regulonThresholds` AUC thresholds for each regulon.
 
-
+### Subclusters is incorrect, ignore for now
 - `Subclusters` a JSON string containing information about subclusters including embeddings - Very inefficient for now
 ```json
 Subclusters = {

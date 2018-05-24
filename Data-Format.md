@@ -47,8 +47,8 @@ MetaData = {
       }]
 }
 ```
-Where:-
- * `attributes` a unique list of values for each metadata annotation i.e. Age, Genotype
+Where:
+ * `annotations` a unique list of values for each metadata annotation i.e. Age, Genotype
  * `embeddings` names and IDs for each embedding in `Embeddings_X` and `Embeddings_Y`.
  * `clusterings` Descriptions and sources from each clustering. ID matches Z in `ClusterMarkers_Z`.
  * `regulonThresholds` AUC thresholds for each regulon.
@@ -86,7 +86,7 @@ Subclusters = {
 - `HsapOrthologues` an M array of type string storing the gene symbols of the Human orthologous
 - `MmusOrthologues` an M array of type string storing the gene symbols of the Fly orthologous
 - `Regulons` an M-by-X matrix of type string where X is the number of regulons inferred by SCENIC. This is used to store the genes present in each of the regulons.
-- `ClusteringMarkers_Z` an M-by-X matrix of type string where X is the number clusters found across all the analysis and Z is the index number of corresponding Seurat cluster in SeuratClusterings column attribute.
+- `ClusterMarkers_Z` an M-by-X matrix of type string where X is the number clusters found across all the analysis and Z is the index number of corresponding Seurat cluster in Clusterings column attribute.
 - `GeneSets` an M-by-X matrix of type string where X is the number of external gene sets.
 
 # Column attributes

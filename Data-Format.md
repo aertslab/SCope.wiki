@@ -4,7 +4,7 @@ We follow the normal convention for loom files where possible, but with some ext
 We define `M` and `N` as the number of rows and the number of columns respectively in the expression matrix.
 
 # Global attributes
-- `Title` a string label identifiying the data containing in the loom file
+- `title` a string label identifiying the data containing in the loom file
 - `SCopeTreeL1` top level category in SCope
 - `SCopeTreeL2` second level category in SCope
 - `SCopeTreeL3` third level category in SCope

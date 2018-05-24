@@ -16,30 +16,24 @@ MetaData = {
         "values": []
     }],
     "embeddings": [{
-        "id": 0,
+        "id": -1,
         "name": "SCENIC 25PC, 60 perplexity",
-        "parentClusteringId": -1,
-        "clusterId": 0,
-        "default": true
     }, {
         "id": 1,
         "name": "Seurat 82PC, 30 perplexity",
-        "parentClusteringId": -1,
-        "clusterId": 0,
-        "default": false
     }],
     "clusterings": [{
         "id": 0,
-        "level": 0,
-        "parentClusteringId": -1,
         "group": "Seurat",
         "name": "Seurat resolution 2.0",
-        "params": {
-            "resolution": 2
-        },
         "clusters": [{
             "id": 0,
             "description": "Mushroom Body (1)",
+        }],
+        "clusterMarkerMetrics": [{
+           "accessor": "avg_logFC", 
+           "name": "Avg. logFC",
+           "description": "Average log fold change from Wilcox test (Seurat)"  
         }]
     }],
     "regulonThresholds": [{

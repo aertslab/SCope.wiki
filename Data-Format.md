@@ -90,7 +90,7 @@ Subclusters = {
 - `GeneSets` an M-by-X matrix of type string where X is the number of external gene sets.
 
 # Column attributes
-- `Embedding` an N-by-Y matrix of type float. This is used to stored the coordinates of the cells in a Y-dimensional space.
+- `Embedding` an N-by-Y matrix of type float. This is used to stored the coordinates of the cells in a Y-dimensional space. *Currently only supports N=2. Columns should be named '_X' and '_Y'.
 - `Embeddings_X` a second N-by-Z matrix of type float. Used for storing the X coordinates of the Z extra embeddings.
 - `Embeddings_Y` a second N-by-Z matrix of type float. Used for storing the Y coordinates of the Z extra embeddings.
 - `CellID` an N array of type string storing the cell IDs

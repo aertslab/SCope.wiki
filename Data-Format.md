@@ -15,6 +15,9 @@ MetaData = {
         "name": "",
         "values": []
     }],
+    "metrics": [{
+        "name":""
+    }],
     "embeddings": [{
         "id": -1,
         "name": "SCENIC 25PC, 60 perplexity",

@@ -23,7 +23,7 @@ MetaData = {
         "name": "Seurat 82PC, 30 perplexity",
     }, {
         "id": 1,
-        "name": "DDRTree (monocle)
+        "name": "DDRTree (monocle),
         "id_trajectory": 0
     }],
     "trajectories": [{

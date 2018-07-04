@@ -27,13 +27,10 @@ MetaData = {
     }, {
         "id": 1,
         "name": "DDRTree (monocle)",
-        "id_trajectory": 0
-    }],
-    "trajectories": [{
-      "id": 0,
-      "name": "monocle",
-      "x": [],
-      "y": []
+        "trajectory": {
+           "x": [],
+           "y": []
+        }
     }],
     "clusterings": [{
         "id": 0,

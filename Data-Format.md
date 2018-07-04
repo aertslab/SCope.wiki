@@ -19,8 +19,18 @@ MetaData = {
         "id": -1,
         "name": "SCENIC 25PC, 60 perplexity",
     }, {
-        "id": 1,
+        "id": 0,
         "name": "Seurat 82PC, 30 perplexity",
+    }, {
+        "id": 1,
+        "name": "DDRTree (monocle)
+        "id_trajectory": 0
+    }],
+    "trajectories": [{
+      "id": 0,
+      "name": "monocle",
+      "x": [...],
+      "y": [...]
     }],
     "clusterings": [{
         "id": 0,

@@ -28,15 +28,15 @@ MetaData = {
         "id": 1,
         "name": "DDRTree (monocle)",
         "trajectory": {
-           "nodes": ["V_1", ...],
+           "nodes": ["V_1", "..."],
            "edges": [{
               source: "V_1", 
               target: "V_5"
-           }, ...],
+           }, "..."],
            "coordinates": [{
               x: 0, 
               y: 1
-           }, ...]
+           }, "..."]
         }
     }],
     "clusterings": [{

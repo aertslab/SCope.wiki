@@ -68,7 +68,7 @@ Where:
  * `annotations` a unique list of values for each metadata annotation i.e. Age, Genotype
  * `embeddings` names and IDs for each embedding in `Embeddings_X` and `Embeddings_Y`.
  * `clusterings` Descriptions and sources from each clustering. ID matches Z in `ClusterMarkers_Z`.
- * `regulonThresholds` AUC thresholds for each regulon.
+ * `regulonThresholds` AUC thresholds for each regulon. Make sure regulon is following the following convention [TF-name]_([number-of-genes-in-regulon]g)".
 
 ### Subclusters is incorrect, ignore for now
 - `Subclusters` a JSON string containing information about subclusters including embeddings - Very inefficient for now

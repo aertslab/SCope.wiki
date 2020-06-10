@@ -3,7 +3,9 @@ We follow the normal convention for loom files where possible, but with some ext
 
 We define `M` and `N` as the number of rows and the number of columns respectively in the expression matrix.
 
-# Global attributes
+# SCope Loom Standards
+
+## Global attributes
 - `title` a string label identifiying the data containing in the loom file
 - `SCopeTreeL1` top level category in SCope
 - `SCopeTreeL2` second level category in SCope
@@ -68,9 +70,39 @@ Where:
  * `annotations` a unique list of values for each metadata annotation i.e. Age, Genotype
  * `embeddings` names and IDs for each embedding in `Embeddings_X` and `Embeddings_Y`.
  * `clusterings` Descriptions and sources from each clustering. ID matches Z in `ClusterMarkers_Z`.
- * `regulonThresholds` AUC thresholds for each regulon. Make sure regulon is following the following convention [TF-name]_([number-of-genes-in-regulon]g)".
+ * `regulonThresholds` AUC thresholds for each regulon. Make sure regulon is following the following convention `[TF-name]_([number-of-genes-in-regulon]g)`".
 
-### Subclusters is incorrect, ignore for now
+## Row attributes
+
+- `Gene` an M array of type string storing the symbols of the genes
+- `FBgn` an M array of type string storing the Flybase identifiers of the genes
+- `HsapOrthologues` an M array of type string storing the gene symbols of the Human orthologous
+- `MmusOrthologues` an M array of type string storing the gene symbols of the Fly orthologous
+- `Regulons` an M-by-X matrix of type string where X is the number of regulons inferred by SCENIC. This is used to store the genes present in each of the regulons.
+- `ClusterMarkers_Z` an M-by-X matrix of type string where X is the number clusters found across all the analysis and Z is the index number of corresponding Seurat cluster in Clusterings column attribute.
+
+## Column attributes
+
+- `Embedding` an N-by-Y matrix of type float. This is used to stored the coordinates of the cells in a Y-dimensional space. *Currently only supports N=2.* Columns should be named '_X' and '_Y'.
+- `Embeddings_X` a second N-by-Z matrix of type float. Used for storing the X coordinates of the Z extra embeddings.
+- `Embeddings_Y` a second N-by-Z matrix of type float. Used for storing the Y coordinates of the Z extra embeddings.
+- `CellID` an N array of type string storing the cell IDs
+- `Clusterings` an N-by-Y matrix of type int. This is used to store the clusters from multiple analysis, such as Seurat with a different resolution parameter.
+- `RegulonsAUC` an N-by-Y matrix of type float. This is used to stored the AUC values computed by scoring Y regulons on the cells with AUCell.
+
+# Currently Not Standardized
+
+- `nUMI` an N array of type integer storing the number of UMIs per cell
+- `nGene` an N array of type integer storing the number of genes per cell
+- `Age` an N array of type integer storing the age of the Fly whose the cell is coming from
+- `Replicate` an N array of type integer storing the replicate information of the cell
+- `Sex` an N array of type boolean storing the sex of the Fly whose the cell is coming from
+- `Genotype` an N array of type string storing the genotype of the Fly whose the cell is coming from
+
+# Deprecated
+
+## Global attribute
+
 - `Subclusters` a JSON string containing information about subclusters including embeddings - Very inefficient for now
 ```json
 Subclusters = {
@@ -97,25 +129,6 @@ Subclusters = {
 }
 ```
 
-# Row attributes
-- `Gene` an M array of type string storing the symbols of the genes
-- `FBgn` an M array of type string storing the Flybase identifiers of the genes
-- `HsapOrthologues` an M array of type string storing the gene symbols of the Human orthologous
-- `MmusOrthologues` an M array of type string storing the gene symbols of the Fly orthologous
-- `Regulons` an M-by-X matrix of type string where X is the number of regulons inferred by SCENIC. This is used to store the genes present in each of the regulons.
-- `ClusterMarkers_Z` an M-by-X matrix of type string where X is the number clusters found across all the analysis and Z is the index number of corresponding Seurat cluster in Clusterings column attribute.
-- `GeneSets` an M-by-X matrix of type string where X is the number of external gene sets.
+## Row Attribute
 
-# Column attributes
-- `Embedding` an N-by-Y matrix of type float. This is used to stored the coordinates of the cells in a Y-dimensional space. *Currently only supports N=2.* Columns should be named '_X' and '_Y'.
-- `Embeddings_X` a second N-by-Z matrix of type float. Used for storing the X coordinates of the Z extra embeddings.
-- `Embeddings_Y` a second N-by-Z matrix of type float. Used for storing the Y coordinates of the Z extra embeddings.
-- `CellID` an N array of type string storing the cell IDs
-- `Clusterings` an N-by-Y matrix of type int. This is used to store the clusters from multiple analysis, such as Seurat with a different resolution parameter.
-- `RegulonsAUC` an N-by-Y matrix of type float. This is used to stored the AUC values computed by scoring Y regulons on the cells with AUCell.
-- `nUMI` an N array of type integer storing the number of UMIs per cell
-- `nGene` an N array of type integer storing the number of genes per cell
-- `Age` an N array of type integer storing the age of the Fly whose the cell is coming from
-- `Replicate` an N array of type integer storing the replicate information of the cell
-- `Sex` an N array of type boolean storing the sex of the Fly whose the cell is coming from
-- `Genotype` an N array of type string storing the genotype of the Fly whose the cell is coming from
+- `GeneSets` an M-by-X matrix of type string where X is the number of external gene sets.

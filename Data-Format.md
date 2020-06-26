@@ -102,9 +102,6 @@ Where:
 ## Row attributes
 
 - `Gene` an M array of type string storing the symbols of the genes
-- `FBgn` an M array of type string storing the Flybase identifiers of the genes
-- `HsapOrthologues` an M array of type string storing the gene symbols of the Human orthologous
-- `MmusOrthologues` an M array of type string storing the gene symbols of the Fly orthologous
 - `Regulons` an M-by-X matrix of type string where X is the number of regulons inferred by SCENIC. This is used to store the genes present in each of the regulons.
 - `ClusterMarkers_Z` an M-by-X matrix of type string where X is the number clusters found across all the analysis and Z is the index number of corresponding Seurat cluster in Clusterings column attribute.
 
